@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="style.css">
+    <title>Formulário</title>
+</head>
+<body>
+    <h1 class="titulo">Formulário</h1>
+    <div class="container">
+        <form id="registro" class="form">
+            <div class="campo-formulario">
+                <label for="nome">Nome:</label>
+                <input type="text" name="nome" id="nome" autocomplete="off">
+                <small></small>
+            </div>
+            <div class="campo-formulario">
+                <label for="sobrenome">Sobrenome:</label>
+                <input type="text" name="sobrenome" id="sobrenome" autocomplete="off">
+                <small></small>
+            </div>
+            <div class="campo-formulario">
+                <label for="email">E-mail:</label>
+                <input type="text" name="email" id="email" autocomplete="off">
+                <small></small>
+            </div>
+            <div class="campo-formulario">
+                <label for="idade">Idade:</label>
+                <input type="number" name="idade" id="idade" autocomplete="off" min="1" max="119">
+                <small></small>
+            </div>
+            <div class="campo-formulario">
+                <input class="btn" type="submit" value="Enviar">
+            </div>
+        </form>
+    </div>
+    <script src="script.js"></script>
+</body>
+</html>

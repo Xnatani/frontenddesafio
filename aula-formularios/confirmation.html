@@ -1,0 +1,34 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="style.css">
+    <title>Confirmação</title>
+</head>
+<body>
+    <h1 class="titulo">Confirme seus dados</h1>
+    <div class="container">
+        <div class="form">
+            <div class="campo-formulario">
+                <label>Nome: <span id="nomeDisplay"></span></label>
+            </div>
+            <div class="campo-formulario">
+                <label>Sobrenome: <span id="sobrenomeDisplay"></span></label>
+            </div>
+            <div class="campo-formulario">
+                <label>Email: <span id="emailDisplay"></span></label>
+            </div>
+            <div class="campo-formulario">
+                <label>Idade: <span id="idadeDisplay"></span></label>
+            </div>
+            
+            <div class="campo-formulario" style="display: flex; gap: 10px;">
+                <button class="btn" id="btnEditar" style="background: #6c757d;">Editar Dados</button>
+                <button class="btn" id="btnConfirmar">Confirmar</button>
+            </div>
+        </div>
+    </div>
+    <script src="confirmation.js"></script>
+</body>
+</html>
